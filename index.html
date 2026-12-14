@@ -602,7 +602,7 @@
           <a href="#services" class="hover:text-[var(--ink)] transition-colors">Services</a>
           <a href="#work" class="hover:text-[var(--ink)] transition-colors flex items-center gap-1.5">
             <span class="w-2 h-2 rounded-full" style="background: var(--accent)"></span>
-            Portfolio (14)
+            Portfolio (18)
           </a>
           <a href="#protocol" class="hover:text-[var(--ink)] transition-colors">AI Protocol Book</a>
           <a href="#process" class="hover:text-[var(--ink)] transition-colors">Process</a>
@@ -659,7 +659,7 @@
         </div>
         <div class="grid grid-cols-2 gap-2.5 text-sm font-display font-bold">
           <a href="#services" class="p-3 rounded-xl chip-surface">01. Services</a>
-          <a href="#work" class="p-3 rounded-xl chip-surface" style="color: var(--accent)">02. Portfolio (14)</a>
+          <a href="#work" class="p-3 rounded-xl chip-surface" style="color: var(--accent)">02. Portfolio (18)</a>
           <a href="#protocol" class="p-3 rounded-xl chip-surface">03. AI Protocol</a>
           <a href="#process" class="p-3 rounded-xl chip-surface">04. Process</a>
           <a href="#ecosystem" class="p-3 rounded-xl chip-surface">05. Social Hub</a>
@@ -851,8 +851,8 @@
 
         <!-- Filter Buttons -->
         <div class="flex flex-wrap gap-2" role="group" aria-label="Filter Portfolio">
-          <button type="button" class="filter-btn px-4 py-2 rounded-full text-xs font-mono-tech font-bold uppercase tracking-wider border transition cursor-pointer" data-filter="all" aria-pressed="true" style="background: var(--accent); color: #fff; border-color: var(--accent)">All Work (14)</button>
-          <button type="button" class="filter-btn px-4 py-2 rounded-full text-xs font-mono-tech font-bold uppercase tracking-wider chip-surface cursor-pointer" data-filter="video" aria-pressed="false">Videos &amp; Ads (9)</button>
+          <button type="button" class="filter-btn px-4 py-2 rounded-full text-xs font-mono-tech font-bold uppercase tracking-wider border transition cursor-pointer" data-filter="all" aria-pressed="true" style="background: var(--accent); color: #fff; border-color: var(--accent)">All Work (18)</button>
+          <button type="button" class="filter-btn px-4 py-2 rounded-full text-xs font-mono-tech font-bold uppercase tracking-wider chip-surface cursor-pointer" data-filter="video" aria-pressed="false">Videos &amp; Ads (13)</button>
           <button type="button" class="filter-btn px-4 py-2 rounded-full text-xs font-mono-tech font-bold uppercase tracking-wider chip-surface cursor-pointer" data-filter="design" aria-pressed="false">Book &amp; Brand Identity (3)</button>
           <button type="button" class="filter-btn px-4 py-2 rounded-full text-xs font-mono-tech font-bold uppercase tracking-wider chip-surface cursor-pointer" data-filter="web" aria-pressed="false">Google Play Apps &amp; Web (2)</button>
         </div>
@@ -1517,6 +1517,83 @@
          ---------------------------------------------------------------------- */
       const PORTFOLIO_ITEMS = [
         {
+          id: 'vid13',
+          k: 'video', t: 'video',
+          candidates: ['media/credit-book-app-features.mp4'],
+          p: 'media/credit-book-app-features.jpg',
+          n: 'Credit Book — App Features Motion Graphics',
+          tag: 'Motion Graphics · App Promo · 0:32',
+          aspect: '9/16',
+          synthMode: 0,
+          desc: 'A fast, kinetic-type walkthrough of the Credit Book app: notebook problem, debt list, WhatsApp reminders and PDF statements.'
+        },
+        {
+          id: 'vid10',
+          k: 'video', t: 'video',
+          candidates: ['media/credit-book-mama-chidi-ugc-ad.mp4'],
+          p: 'media/credit-book-mama-chidi-ugc-ad.jpg',
+          n: 'Credit Book — "She Said She Doesn\'t Owe" AI UGC Ad',
+          tag: 'AI UGC App Ad · 0:38',
+          aspect: '9/16',
+          synthMode: 0,
+          desc: 'A Lagos-street drama ad for our own app, Credit Book: AI-generated scenes, a real screen recording inside a phone with tap highlights, burned-in captions and a Nigerian voiceover.'
+        },
+        {
+          id: 'vid12',
+          k: 'video', t: 'video',
+          candidates: ['media/credit-book-mama-tee-ad.mp4'],
+          p: 'media/credit-book-mama-tee-ad.jpg',
+          n: 'Credit Book — Mama Tee Animated Explainer',
+          tag: '2D Animated App Ad · 0:29',
+          aspect: '9/16',
+          synthMode: 0,
+          desc: 'A colourful animated short about a provisions-shop owner who swaps her notebook for Credit Book. Made for TikTok, Reels and WhatsApp Status.'
+        },
+        {
+          id: 'vid6',
+          k: 'video', t: 'video',
+          candidates: ['media/oraimo-earbuds-spec-ad.mp4'],
+          p: 'media/oraimo-earbuds-spec-ad.jpg',
+          n: 'Oraimo True Wireless Earbuds — AI Spec Ad',
+          tag: 'Spec Ad · AI Product Film · 0:27',
+          aspect: '16/9',
+          synthMode: 0,
+          desc: 'Self-initiated concept ad (not commissioned by Oraimo): a lifestyle story in the park and the city, voiceover, and a 3D product reveal. Made entirely with AI.'
+        },
+        {
+          id: 'vid8',
+          k: 'video', t: 'video',
+          candidates: ['media/sunset-conversation-ai-film.mp4'],
+          p: 'media/sunset-conversation-ai-film.jpg',
+          n: 'Sunset Conversation — Cinematic AI Film Scene',
+          tag: 'AI Film Scene · 0:36',
+          aspect: '16/9',
+          synthMode: 3,
+          desc: 'A dialogue scene on a beach at golden hour: consistent characters, cinematic framing and natural lighting, built with AI video tools.'
+        },
+        {
+          id: 'vid7',
+          k: 'video', t: 'video',
+          candidates: ['media/ugc-skincare-ad.mp4'],
+          p: 'media/ugc-skincare-ad.jpg',
+          n: 'AI UGC Skincare Ad — Creator Testimonial',
+          tag: 'AI UGC Ad · 0:13',
+          aspect: '9/16',
+          synthMode: 0,
+          desc: 'A talking-head UGC-style product testimonial for a skincare serum, generated with AI: natural delivery, product in hand, ready for TikTok and Reels.'
+        },
+        {
+          id: 'vid11',
+          k: 'video', t: 'video',
+          candidates: ['media/credit-book-chidi-wedding-ad.mp4'],
+          p: 'media/credit-book-chidi-wedding-ad.jpg',
+          n: 'Credit Book — Chidi\'s Aso-Ebi Story Ad',
+          tag: 'AI Story Ad · Motion Graphics · 0:36',
+          aspect: '9/16',
+          synthMode: 0,
+          desc: 'A gadget seller collects his debts in time for his sister\'s wedding: AI footage with designed type, app screens, credit-alert animations and a voiceover.'
+        },
+        {
           id: 'vid1',
           k: 'video', t: 'video',
           candidates: ['media/serum-story-ad.mp4'],
@@ -1572,39 +1649,6 @@
           desc: 'Creator commentary cutting into "STATIC" — a rainy cyberpunk power-station animated sequence and NYC golden-hour sketchbook scene made 100% with AI.'
         },
         {
-          id: 'vid6',
-          k: 'video', t: 'video',
-          candidates: ['media/oraimo-earbuds-spec-ad.mp4'],
-          p: 'media/oraimo-earbuds-spec-ad.jpg',
-          n: 'Oraimo True Wireless Earbuds — AI Spec Ad',
-          tag: 'Spec Ad · AI Product Film · 0:27',
-          aspect: '16/9',
-          synthMode: 0,
-          desc: 'Self-initiated concept ad (not commissioned by Oraimo): a lifestyle story in the park and the city, voiceover, and a 3D product reveal. Made entirely with AI.'
-        },
-        {
-          id: 'vid7',
-          k: 'video', t: 'video',
-          candidates: ['media/ugc-skincare-ad.mp4'],
-          p: 'media/ugc-skincare-ad.jpg',
-          n: 'AI UGC Skincare Ad — Creator Testimonial',
-          tag: 'AI UGC Ad · 0:13',
-          aspect: '9/16',
-          synthMode: 0,
-          desc: 'A talking-head UGC-style product testimonial for a skincare serum, generated with AI: natural delivery, product in hand, ready for TikTok and Reels.'
-        },
-        {
-          id: 'vid8',
-          k: 'video', t: 'video',
-          candidates: ['media/sunset-conversation-ai-film.mp4'],
-          p: 'media/sunset-conversation-ai-film.jpg',
-          n: 'Sunset Conversation — Cinematic AI Film Scene',
-          tag: 'AI Film Scene · 0:36',
-          aspect: '16/9',
-          synthMode: 3,
-          desc: 'A dialogue scene on a beach at golden hour: consistent characters, cinematic framing and natural lighting, built with AI video tools.'
-        },
-        {
           id: 'vid9',
           k: 'video', t: 'video',
           candidates: ['media/into-the-forest-ai-short.mp4'],
@@ -1643,22 +1687,22 @@
           desc: 'Official Yabdev Studio circular monochrome stencil emblem with concave perspective-warped lettering.'
         },
         {
-          id: 'img4',
+          id: 'app1',
           k: 'web', t: 'img',
-          candidates: ['img/B1.png', 'B1.png'],
-          n: 'Astraeus Gym House — High-Conversion Web Platform',
-          tag: 'Website Design',
-          artType: 'web-gym',
-          desc: 'Custom responsive web platform engineered for high membership conversion and bold athletic branding.'
+          candidates: ['media/credit-book-app.jpg'],
+          n: 'Credit Book — Customer Debt Ledger App (Android + iPhone)',
+          tag: 'Mobile App · React Native',
+          link: 'https://yabtech.site/creditbook/app/',
+          linkText: 'Try the iPhone web app',
+          desc: 'Our own app: shop owners record goods given on credit and payments received, send WhatsApp and SMS reminders, and share PDF statements. Works offline, Pro unlocks via Google Play Billing. Built with React Native and Expo.'
         },
         {
-          id: 'img5',
+          id: 'brand1',
           k: 'design', t: 'img',
-          candidates: ['img/fashion 4.png', 'img/music1.jpg', 'img/sd.JPG'],
-          n: 'Brand Campaigns, Boutique & Album Art Direction',
-          tag: 'Graphic Design Archive',
-          artType: 'brand-poster',
-          desc: ' High-contrast social media campaigns, music cover art, and luxury fashion posters.'
+          candidates: ['media/credit-book-brand-kit.jpg'],
+          n: 'Credit Book — Brand & Campaign Kit',
+          tag: 'App Branding · Social Graphics',
+          desc: 'App icon, Google Play feature graphic, WhatsApp Status and Instagram feed post designed for the Credit Book launch campaign.'
         }
       ];
 
@@ -1734,7 +1778,7 @@
         ];
 
         function render(now) {
-          const t = (now - startTime) * 0.001;
+          const t = Math.max(0, (now - startTime) * 0.001);
           const w = canvas.width = canvas.clientWidth || 420;
           const h = canvas.height = canvas.clientHeight || 520;
 
@@ -1947,9 +1991,10 @@
       let activeHeroIdx = 3; // Default to Video 4 (16:9 NYC Crosswalk AI Animation)
       let stopHeroStory = null;
 
+      const HERO_IDS = ['vid1', 'vid2', 'vid3', 'vid4', 'vid5'];
       function loadHeroChannel(idx) {
         activeHeroIdx = idx;
-        const item = PORTFOLIO_ITEMS[idx];
+        const item = PORTFOLIO_ITEMS.find(x => x.id === HERO_IDS[idx]);
         if (stopHeroStory) stopHeroStory();
         stopHeroStory = startVideoStoryboardCanvas(heroCanvasEl, item);
 
@@ -2319,6 +2364,7 @@
                 <img src="${imgSrc}" alt="${escapeHtml(item.n)}" class="relative z-10 w-full h-full object-contain bg-black/80" onerror="this.style.display='none'">
               </div>
               <p class="text-xs sm:text-sm text-white/80 mt-4 text-center max-w-xl">${escapeHtml(item.desc || '')}</p>
+              ${item.link ? `<a href="${item.link}" target="_blank" rel="noopener" class="btn-primary !py-2 !px-4 !text-xs mt-4"><i class="ph-bold ph-arrow-square-out"></i> ${escapeHtml(item.linkText || 'Open')}</a>` : ''}
             </div>
           `;
         }
