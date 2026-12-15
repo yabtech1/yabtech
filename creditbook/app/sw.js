@@ -1,6 +1,6 @@
 // Credit Book web edition: works offline after the first visit.
 // Pages: network first (so updates arrive), cached copy when offline. Files: cache first (their names change when they change).
-const CACHE = 'creditbook-v4';
+const CACHE = 'creditbook-v5';
 const BASE = '/creditbook/app/';
 
 self.addEventListener('install', (e) => {
