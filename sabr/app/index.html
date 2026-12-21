@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no, viewport-fit=cover" />
+    <title>SABR</title>
+    <meta name="description" content="Duas, morning and evening adhkar, ruqyah and verses on patience. Free, with no ads." />
+    <meta name="theme-color" content="#12352C" />
+    <link rel="manifest" href="/sabr/app/manifest.webmanifest" />
+    <link rel="icon" href="/sabr/app/icons/icon-192.png" />
+    <link rel="apple-touch-icon" href="/sabr/app/icons/icon-180.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="SABR" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="robots" content="noindex" />
+    <style>
+      /* On the Home Screen the app fills the whole screen; it leaves room for the clock and the home bar itself. */
+      html, body { height: 100%; }
+      @media (display-mode: standalone) { html, body { height: 100vh; } }
+      body { margin: 0; overflow: hidden; background: #12352C; }
+      #root { height: 100%; display: flex; }
+    </style>
+  <link rel="icon" href="/sabr/app/favicon.ico"/></head>
+  <body>
+    <noscript>SABR needs JavaScript turned on.</noscript>
+    <div id="root"></div>
+    <script>
+      if ('serviceWorker' in navigator && location.pathname.startsWith('/sabr/app/')) {
+        addEventListener('load', () => navigator.serviceWorker.register('/sabr/app/sw.js', { scope: '/sabr/app/' }));
+      }
+    </script>
+  <script src="/sabr/app/_expo/static/js/web/__expo-metro-runtime-a75cbb0a3bb0b930e7b6db73a09a7b53.js" defer></script><script src="/sabr/app/_expo/static/js/web/__common-be530b129a991ce3c1239a5acbc10f25.js" defer></script><script src="/sabr/app/_expo/static/js/web/entry-eb4b3db2231ffce247e869d5697c7066.js" defer></script>
+</body>
+</html>

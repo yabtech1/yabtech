@@ -8,6 +8,8 @@
 <script>
   // The Credit Book web app lives at /creditbook/app/. A refresh on one of its inner pages lands here: send it back to the app.
   if (location.pathname.indexOf('/creditbook/app/') === 0) location.replace('/creditbook/app/');
+  // The same for the SABR web app.
+  if (location.pathname.indexOf('/sabr/app/') === 0) location.replace('/sabr/app/');
 </script>
 <style>
   body { margin: 0; min-height: 100vh; display: grid; place-items: center; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; background: #F4F6F9; color: #1b1f24; text-align: center; }
