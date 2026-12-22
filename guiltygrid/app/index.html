@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no, viewport-fit=cover" />
+    <title>Guilty Grid</title>
+    <meta name="description" content="Drag the suspects to their seats, follow the picture clues and catch the thief." />
+    <meta name="theme-color" content="#2D2F6B" />
+    <link rel="manifest" href="/guiltygrid/app/manifest.webmanifest" />
+    <link rel="icon" href="/guiltygrid/app/icons/icon-192.png" />
+    <link rel="apple-touch-icon" href="/guiltygrid/app/icons/icon-180.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Guilty Grid" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="robots" content="noindex" />
+    <style>
+      /* On the Home Screen the app fills the whole screen; it leaves room for the clock and the home bar itself. */
+      html, body { height: 100%; }
+      @media (display-mode: standalone) { html, body { height: 100vh; } }
+      body { margin: 0; overflow: hidden; overscroll-behavior: none; touch-action: manipulation; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; background: #2D2F6B; }
+      #root { height: 100%; display: flex; }
+    </style>
+  </head>
+  <body>
+    <noscript>Guilty Grid needs JavaScript turned on.</noscript>
+    <div id="root"></div>
+    <script>
+      if ('serviceWorker' in navigator && location.pathname.startsWith('/guiltygrid/app/')) {
+        addEventListener('load', () => navigator.serviceWorker.register('/guiltygrid/app/sw.js', { scope: '/guiltygrid/app/' }));
+      }
+    </script>
+  <script src="/guiltygrid/app/_expo/static/js/web/__expo-metro-runtime-a75cbb0a3bb0b930e7b6db73a09a7b53.js" defer></script><script src="/guiltygrid/app/_expo/static/js/web/__common-d0f5ac53dad0e1e683478c1c8a8b0fa9.js" defer></script><script src="/guiltygrid/app/_expo/static/js/web/entry-e48c3240fe3c1994c16fa211943cf761.js" defer></script>
+</body>
+</html>
