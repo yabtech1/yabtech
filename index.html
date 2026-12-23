@@ -603,7 +603,7 @@
           <a href="#services" class="hover:text-[var(--ink)] transition-colors">Services</a>
           <a href="#work" class="hover:text-[var(--ink)] transition-colors flex items-center gap-1.5">
             <span class="w-2 h-2 rounded-full" style="background: var(--accent)"></span>
-            Portfolio (24)
+            Portfolio (25)
           </a>
           <a href="#protocol" class="hover:text-[var(--ink)] transition-colors">AI Protocol Book</a>
           <a href="#process" class="hover:text-[var(--ink)] transition-colors">Process</a>
@@ -660,7 +660,7 @@
         </div>
         <div class="grid grid-cols-2 gap-2.5 text-sm font-display font-bold">
           <a href="#services" class="p-3 rounded-xl chip-surface">01. Services</a>
-          <a href="#work" class="p-3 rounded-xl chip-surface" style="color: var(--accent)">02. Portfolio (24)</a>
+          <a href="#work" class="p-3 rounded-xl chip-surface" style="color: var(--accent)">02. Portfolio (25)</a>
           <a href="#protocol" class="p-3 rounded-xl chip-surface">03. AI Protocol</a>
           <a href="#process" class="p-3 rounded-xl chip-surface">04. Process</a>
           <a href="#ecosystem" class="p-3 rounded-xl chip-surface">05. Social Hub</a>
@@ -852,8 +852,8 @@
 
         <!-- Filter Buttons -->
         <div class="flex flex-wrap gap-2" role="group" aria-label="Filter Portfolio">
-          <button type="button" class="filter-btn px-4 py-2 rounded-full text-xs font-mono-tech font-bold uppercase tracking-wider border transition cursor-pointer" data-filter="all" aria-pressed="true" style="background: var(--accent); color: #fff; border-color: var(--accent)">All Work (24)</button>
-          <button type="button" class="filter-btn px-4 py-2 rounded-full text-xs font-mono-tech font-bold uppercase tracking-wider chip-surface cursor-pointer" data-filter="video" aria-pressed="false">Videos &amp; Ads (19)</button>
+          <button type="button" class="filter-btn px-4 py-2 rounded-full text-xs font-mono-tech font-bold uppercase tracking-wider border transition cursor-pointer" data-filter="all" aria-pressed="true" style="background: var(--accent); color: #fff; border-color: var(--accent)">All Work (25)</button>
+          <button type="button" class="filter-btn px-4 py-2 rounded-full text-xs font-mono-tech font-bold uppercase tracking-wider chip-surface cursor-pointer" data-filter="video" aria-pressed="false">Videos &amp; Ads (20)</button>
           <button type="button" class="filter-btn px-4 py-2 rounded-full text-xs font-mono-tech font-bold uppercase tracking-wider chip-surface cursor-pointer" data-filter="design" aria-pressed="false">Book &amp; Brand Identity (3)</button>
           <button type="button" class="filter-btn px-4 py-2 rounded-full text-xs font-mono-tech font-bold uppercase tracking-wider chip-surface cursor-pointer" data-filter="web" aria-pressed="false">Google Play Apps &amp; Web (2)</button>
         </div>
@@ -1517,6 +1517,17 @@
          1. EXACT UPLOADED PORTFOLIO ITEMS (5 VIDEOS + 3 UPLOADED IMAGES + 2 WEB)
          ---------------------------------------------------------------------- */
       const PORTFOLIO_ITEMS = [
+        {
+          id: 'vid20',
+          k: 'video', t: 'video',
+          candidates: ['media/fernlow-hand-cream-ad.mp4'],
+          p: 'media/fernlow-hand-cream-ad.jpg',
+          n: 'Fernlow Hand Cream — AI UGC Ad',
+          tag: 'AI UGC Ad · 0:15',
+          aspect: '9/16',
+          synthMode: 0,
+          desc: 'A sample ad for a made-up hand cream brand, aimed at shoppers in Ireland and the UK. The presenter, her Dublin accent and the kitchen are AI-generated and stay the same in every shot.'
+        },
         {
           id: 'vid14',
           k: 'video', t: 'video',
