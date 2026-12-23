@@ -1716,13 +1716,13 @@
         {
           id: 'vid5',
           k: 'video', t: 'video',
-          candidates: ['media/can-ai-replace-hollywood.mp4'],
-          p: 'media/can-ai-replace-hollywood.jpg',
+          candidates: ['media/static-ai-animated-film.mp4'],
+          p: 'media/static-ai-animated-film.jpg',
           n: 'Can AI Replace Hollywood in Film? — STATIC Animated Series',
-          tag: 'AI Documentary & VFX · 1:40',
+          tag: 'AI Animated Film & VFX · 1:07',
           aspect: '16/9',
           synthMode: 4,
-          desc: 'Creator commentary cutting into "STATIC" — a rainy cyberpunk power-station animated sequence and NYC golden-hour sketchbook scene made 100% with AI.'
+          desc: '"STATIC": a rainy cyberpunk power-station sequence, an electric title reveal and an NYC golden-hour sketchbook scene, made 100% with AI.'
         },
         {
           id: 'vid19',
@@ -1845,13 +1845,11 @@
             { dur: 4, bg1: '#14532d', bg2: '#0f172a', title: 'PARK REUNION // GOLDEN HOUR', sub: 'Hand on shoulder — emotional connection', cap: '♪ That you were always with me when it hurts ♪', hi: 'always' },
             { dur: 4, bg1: '#7c2d12', bg2: '#1e1b4b', title: 'SUNSET AVENUE WALK', sub: 'Walking side-by-side into golden sunset', cap: '♪ I don\'t wanna lose you ♪', hi: 'lose you' }
           ],
-          // Video 5: Can AI Replace Hollywood? + STATIC Animated Series (1:40)
+          // Video 5: Can AI Replace Hollywood? + STATIC Animated Series (1:07)
           [
-            { dur: 4, bg1: '#1e1b4b', bg2: '#3b0764', title: 'YABDEV STUDIO COMMENTARY', sub: 'Creator in Red Tee · Blue Neon Room', cap: 'CAN AI REPLACE HOLLYWOOD IN FILM MAKING?', hi: 'HOLLYWOOD' },
             { dur: 4, bg1: '#0c4a6e', bg2: '#020617', title: 'RAINY POWER STATION VFX', sub: 'Marcus awakened by blue electric surge', cap: '"Something happened... something\'s wrong with me!"', hi: 'happened' },
             { dur: 4, bg1: '#3b0764', bg2: '#090d16', title: 'NEON ALLEY MOTORCYCLE RESCUE', sub: 'Electric graffiti logo: STATIC', cap: '⚡ STATIC — 3 DAYS EARLIER ⚡', hi: 'STATIC' },
-            { dur: 4, bg1: '#78350f', bg2: '#1e1b4b', title: 'GOLDEN HOUR SKETCHBOOK', sub: 'WARCUX graffiti book & bicycle scene', cap: '"Still scribbling in that little book of yours, Marcus?"', hi: 'Marcus?' },
-            { dur: 4, bg1: '#1e1b4b', bg2: '#31102f', title: '100% MADE USING AI', sub: 'No shooting crew · No cameras · No $100k budget', cap: 'JUST ME, MY PC & AI — SUBSCRIBE TO CHANNEL', hi: 'USING AI' }
+            { dur: 4, bg1: '#78350f', bg2: '#1e1b4b', title: 'GOLDEN HOUR SKETCHBOOK', sub: 'WARCUX graffiti book & bicycle scene', cap: '"Still scribbling in that little book of yours, Marcus?"', hi: 'Marcus?' }
           ]
         ];
 
@@ -1959,7 +1957,7 @@
             ctx.fillStyle = '#ffffff';
             ctx.font = '900 26px "Syne", sans-serif';
             ctx.textAlign = 'center';
-            ctx.fillText(sceneIdx === 2 ? '⚡ STATIC ⚡' : 'AI vs HOLLYWOOD', cx, cy + 8);
+            ctx.fillText(sceneIdx === 1 ? '⚡ STATIC ⚡' : 'AI vs HOLLYWOOD', cx, cy + 8);
           }
           ctx.restore();
 
