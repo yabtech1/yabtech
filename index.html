@@ -6,6 +6,9 @@
   <title>Yabdev Studio — AI Video Production, UGC Ads & App Development</title>
   <meta name="description" content="Yabdev Studio makes story-driven AI videos, UGC product ads, 2D/3D animation, websites and mobile apps for brands and creators worldwide. Free AI video tutorials included.">
   <meta name="theme-color" content="#F6F5F2">
+  <meta name="color-scheme" content="light dark">
+  <meta name="darkreader-lock">
+  <script>if (matchMedia('(prefers-color-scheme: dark)').matches) { document.documentElement.dataset.theme = 'obsidian'; document.querySelector('meta[name=theme-color]').content = '#0B0E1E'; }</script>
   <link rel="canonical" href="https://yabtech.site/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Yabdev Studio">
@@ -532,6 +535,8 @@
   </style>
 <script src="/analytics.js" defer></script>
 <style>
+  /* Phones: nothing may run past the right edge. */
+  @media(max-width:640px){#contact *,#protocol *{min-width:0}#contact h2,#protocol h2{font-size:clamp(19px,6vw,30px);line-height:1.15;overflow-wrap:anywhere}#contact .btn-primary,#contact .btn-ghost{max-width:100%}}
   .more-menu{position:relative}
   .more-menu summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:6px}
   .more-menu summary::-webkit-details-marker{display:none}
@@ -2718,9 +2723,8 @@
       };
 
       const themeBtns = document.querySelectorAll('[data-set-theme]');
-      themeBtns.forEach(btn => {
-        btn.addEventListener('click', () => {
-          const t = btn.getAttribute('data-set-theme');
+      const applyTheme = (t) => {
+          document.querySelector('meta[name=theme-color]').content = t === 'obsidian' ? '#0B0E1E' : '#F6F5F2';
           document.documentElement.setAttribute('data-theme', t);
           themeBtns.forEach(b => b.setAttribute('aria-pressed', b.getAttribute('data-set-theme') === t ? 'true' : 'false'));
           if (pointLight1 && THEME_COLORS[t]) {
@@ -2730,8 +2734,13 @@
             wireMesh.material.color.setHex(THEME_COLORS[t].p);
             particleSystem.material.color.setHex(THEME_COLORS[t].p);
           }
-        });
-      });
+      };
+      let themeChosen = false;
+      themeBtns.forEach(btn => btn.addEventListener('click', () => { themeChosen = true; applyTheme(btn.getAttribute('data-set-theme')); }));
+      // Phones and computers in dark mode start on Night, until the visitor picks a look.
+      const darkMode = matchMedia('(prefers-color-scheme: dark)');
+      if (darkMode.matches) applyTheme('obsidian');
+      darkMode.addEventListener('change', (e) => { if (!themeChosen) applyTheme(e.matches ? 'obsidian' : 'daylight'); });
 
       function animateLoop() {
         requestAnimationFrame(animateLoop);
