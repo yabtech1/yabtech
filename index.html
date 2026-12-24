@@ -545,7 +545,8 @@
   .more-menu[open] summary i{transform:rotate(180deg)}
   .more-panel{--p:#fff;--t:#0B0D17;--m:#575B6B;--h:#F1EFFB;--b:#DDDAD2;background:var(--p);color:var(--t);border:1px solid var(--b);border-radius:20px;padding:18px;box-shadow:0 18px 50px rgba(11,13,23,.22);display:flex;gap:20px}
   [data-theme=obsidian] .more-panel{--p:#14162A;--t:#F4F4FA;--m:#B4B7CC;--h:#262A4A;--b:#343859}
-  nav .more-panel{position:absolute;right:0;top:calc(100% + 18px);z-index:60}
+  nav .more-menu{position:static}
+  nav .more-panel{position:absolute;left:50%;transform:translateX(-50%);top:calc(100% + 10px);z-index:60}
   .more-group{min-width:160px}
   .more-group p{font-size:12px;font-weight:700;color:var(--m);padding:0 10px 6px}
   .more-group a{display:block;padding:9px 10px;border-radius:10px;font-size:14px;font-weight:600;color:var(--t);white-space:nowrap}
@@ -633,7 +634,8 @@
           <details class="more-menu">
             <summary>More <i class="ph-bold ph-caret-down" aria-hidden="true"></i></summary>
             <div class="more-panel">
-              <div class="more-group"><p>Studio</p><a href="#work">My work</a><a href="#process">Process</a><a href="#ecosystem">Social hub</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></div>
+              <div class="more-group"><p>Services and prices</p><a href="/ai-ugc-ads/">AI product ads</a><a href="/ai-video/">AI videos</a><a href="/websites/">Websites &amp; apps</a></div>
+              <div class="more-group"><p>Studio</p><a href="#work">My work</a><a href="/tutorials/">Tutorials</a><a href="#process">Process</a><a href="#ecosystem">Social hub</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></div>
               <div class="more-group"><p>Our apps</p><a href="/creditbook/">Credit Book app</a><a href="/creditbook/terms/">Credit Book terms</a><a href="/creditbook/privacy/">Credit Book privacy</a><a href="/sabr/privacy/">SABR privacy</a><a href="/guiltygrid/privacy/">Guilty Grid privacy</a></div>
               <div class="more-group"><p>Policies</p><a href="/privacy/">Privacy policy</a><a href="/refund/">Refund policy</a></div>
             </div>
@@ -697,8 +699,9 @@
           <a href="#faq" class="p-3 rounded-xl chip-surface">08. FAQ</a>
         </div>
         <details class="more-menu more-mobile">
-          <summary class="p-3 rounded-xl chip-surface text-sm font-display font-bold">Policies &amp; apps <i class="ph-bold ph-caret-down" aria-hidden="true"></i></summary>
+          <summary class="p-3 rounded-xl chip-surface text-sm font-display font-bold">Services, apps &amp; policies <i class="ph-bold ph-caret-down" aria-hidden="true"></i></summary>
           <div class="more-panel">
+            <div class="more-group"><p>Services and prices</p><a href="/ai-ugc-ads/">AI product ads</a><a href="/ai-video/">AI videos</a><a href="/websites/">Websites &amp; apps</a></div>
             <div class="more-group"><p>Policies</p><a href="/privacy/">Privacy policy</a><a href="/refund/">Refund policy</a></div>
             <div class="more-group"><p>Our apps</p><a href="/creditbook/">Credit Book app</a><a href="/creditbook/terms/">Credit Book terms</a><a href="/creditbook/privacy/">Credit Book privacy</a><a href="/sabr/privacy/">SABR privacy</a><a href="/guiltygrid/privacy/">Guilty Grid privacy</a></div>
           </div>
@@ -960,7 +963,7 @@
             </p>
           </div>
           <div class="tilt-inner pt-4 border-t border-[var(--line)] flex items-center justify-between text-xs font-mono-tech font-bold" style="color: var(--accent)">
-            <span>Story-Driven AI Cinema</span>
+            <a href="/ai-video/" class="underline">See samples and price</a>
             <i class="ph-bold ph-arrow-up-right"></i>
           </div>
         </article>
@@ -1032,7 +1035,7 @@
             </p>
           </div>
           <div class="tilt-inner pt-4 border-t border-[var(--line)] flex items-center justify-between text-xs font-mono-tech font-bold" style="color: var(--accent)">
-            <span>Responsive &amp; 3D WebGL</span>
+            <a href="/websites/" class="underline">See packages and price</a>
             <i class="ph-bold ph-arrow-up-right"></i>
           </div>
         </article>
@@ -2784,6 +2787,16 @@
   (() => {
     const menus = [...document.querySelectorAll('.more-menu')];
     document.addEventListener('click', (e) => menus.forEach((m) => { if (!m.contains(e.target) || e.target.closest('.more-panel a')) m.open = false; }));
+    // Once the visitor scrolls the page, open menus fold away after 3 seconds, unless they are using the menu.
+    const nav = document.getElementById('mobile-nav'), btn = document.getElementById('mobile-menu-btn');
+    let timer = 0;
+    const isOpen = () => menus.some((m) => m.open) || !nav.classList.contains('hidden');
+    const stop = () => { clearTimeout(timer); timer = 0; };
+    addEventListener('scroll', () => {
+      if (timer || !isOpen()) return;
+      timer = setTimeout(() => { timer = 0; menus.forEach((m) => (m.open = false)); if (!nav.classList.contains('hidden')) btn.click(); }, 3000);
+    }, { passive: true });
+    [nav, ...menus].forEach((m) => ['pointerdown', 'pointermove', 'keydown', 'scroll'].forEach((n) => m.addEventListener(n, stop, { passive: true })));
     document.addEventListener('keydown', (e) => { if (e.key === 'Escape') menus.forEach((m) => { if (m.open) { m.open = false; m.querySelector('summary').focus(); } }); });
   })();
 </script>
