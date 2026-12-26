@@ -85,6 +85,24 @@
     <priority>0.2</priority>
   </url>
   <url>
+    <loc>https://yabtech.site/terms/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  <url>
+    <loc>https://yabtech.site/sabr/terms/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  <url>
+    <loc>https://yabtech.site/guiltygrid/terms/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  <url>
     <loc>https://yabtech.site/ai-ugc-ads/</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
