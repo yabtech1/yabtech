@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no, viewport-fit=cover" />
+    <title>Arrow Shelf</title>
+    <meta name="description" content="Slide things out along their arrows, match three and keep the shelf clear." />
+    <meta name="theme-color" content="#12566A" />
+    <link rel="manifest" href="/arrowshelf/app/manifest.webmanifest" />
+    <link rel="icon" href="/arrowshelf/app/icons/icon-192.png" />
+    <link rel="apple-touch-icon" href="/arrowshelf/app/icons/icon-180.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Arrow Shelf" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="robots" content="noindex" />
+    <style>
+      /* On the Home Screen the app fills the whole screen; it leaves room for the clock and the home bar itself. */
+      html, body { height: 100%; }
+      @media (display-mode: standalone) { html, body { height: 100vh; } }
+      body { margin: 0; overflow: hidden; overscroll-behavior: none; touch-action: manipulation; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; background: #12566A; }
+      #root { height: 100%; display: flex; }
+    </style>
+  </head>
+  <body>
+    <noscript>Arrow Shelf needs JavaScript turned on.</noscript>
+    <div id="root"></div>
+    <script>
+      if ('serviceWorker' in navigator && location.pathname.startsWith('/arrowshelf/app/')) {
+        addEventListener('load', () => navigator.serviceWorker.register('/arrowshelf/app/sw.js', { scope: '/arrowshelf/app/' }));
+      }
+    </script>
+  <script src="/arrowshelf/app/_expo/static/js/web/entry-315bdf5ff0575cbd7c3244706f9213ec.js" defer></script>
+</body>
+</html>

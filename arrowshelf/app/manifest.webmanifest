@@ -1,0 +1,24 @@
+{
+  "name": "Arrow Shelf",
+  "short_name": "Arrow Shelf",
+  "description": "An arrow and sorting puzzle.",
+  "id": "/arrowshelf/app/",
+  "start_url": "/arrowshelf/app/",
+  "scope": "/arrowshelf/app/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#12566A",
+  "theme_color": "#12566A",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
