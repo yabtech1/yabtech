@@ -627,7 +627,7 @@
           <a href="#services" class="hover:text-[var(--ink)] transition-colors">Services</a>
           <a href="#work" class="hover:text-[var(--ink)] transition-colors flex items-center gap-1.5">
             <span class="w-2 h-2 rounded-full" style="background: var(--accent)"></span>
-            Portfolio (28)
+            Portfolio (31)
           </a>
           <a href="#protocol" class="hover:text-[var(--ink)] transition-colors">AI Protocol Book</a>
           <a href="/tutorials/" class="hover:text-[var(--ink)] transition-colors">Tutorials</a>
@@ -690,7 +690,7 @@
         </div>
         <div class="grid grid-cols-2 gap-2.5 text-sm font-display font-bold">
           <a href="#services" class="p-3 rounded-xl chip-surface">01. Services</a>
-          <a href="#work" class="p-3 rounded-xl chip-surface" style="color: var(--accent)">02. Portfolio (28)</a>
+          <a href="#work" class="p-3 rounded-xl chip-surface" style="color: var(--accent)">02. Portfolio (31)</a>
           <a href="#protocol" class="p-3 rounded-xl chip-surface">03. AI Protocol</a>
           <a href="#process" class="p-3 rounded-xl chip-surface">04. Process</a>
           <a href="#ecosystem" class="p-3 rounded-xl chip-surface">05. Social Hub</a>
@@ -892,9 +892,9 @@
 
         <!-- Filter Buttons -->
         <div class="flex flex-wrap gap-2" role="group" aria-label="Filter Portfolio">
-          <button type="button" class="filter-btn px-4 py-2 rounded-full text-xs font-mono-tech font-bold uppercase tracking-wider border transition cursor-pointer" data-filter="all" aria-pressed="true" style="background: var(--accent); color: #fff; border-color: var(--accent)">All Work (28)</button>
+          <button type="button" class="filter-btn px-4 py-2 rounded-full text-xs font-mono-tech font-bold uppercase tracking-wider border transition cursor-pointer" data-filter="all" aria-pressed="true" style="background: var(--accent); color: #fff; border-color: var(--accent)">All Work (31)</button>
           <button type="button" class="filter-btn px-4 py-2 rounded-full text-xs font-mono-tech font-bold uppercase tracking-wider chip-surface cursor-pointer" data-filter="video" aria-pressed="false">Videos &amp; Ads (23)</button>
-          <button type="button" class="filter-btn px-4 py-2 rounded-full text-xs font-mono-tech font-bold uppercase tracking-wider chip-surface cursor-pointer" data-filter="design" aria-pressed="false">Book &amp; Brand Identity (3)</button>
+          <button type="button" class="filter-btn px-4 py-2 rounded-full text-xs font-mono-tech font-bold uppercase tracking-wider chip-surface cursor-pointer" data-filter="design" aria-pressed="false">Book &amp; Brand Identity (6)</button>
           <button type="button" class="filter-btn px-4 py-2 rounded-full text-xs font-mono-tech font-bold uppercase tracking-wider chip-surface cursor-pointer" data-filter="web" aria-pressed="false">Google Play Apps &amp; Web (2)</button>
         </div>
       </div>
@@ -1569,6 +1569,14 @@
           desc: 'A sample ad for a made-up hand cream brand, aimed at shoppers in Ireland and the UK. The presenter, her Dublin accent and the kitchen are AI-generated and stay the same in every shot.'
         },
         {
+          id: 'brand2',
+          k: 'design', t: 'img',
+          candidates: ['media/wicket-billboard.jpg'], thumb: 'media/wicket-billboard-card.jpg',
+          n: 'Wicket: Billboard',
+          tag: 'Outdoor Advertising · Drinks',
+          desc: 'Billboard for Wicket, a British sparkling drink brand created in our studio. The three cans stand in for cricket stumps, with the bails flying off. Photo: Captain Galaxy, CC BY 4.0, edited.'
+        },
+        {
           id: 'vid14',
           k: 'video', t: 'video',
           candidates: ['media/credit-book-two-shops-ad.mp4'],
@@ -1837,6 +1845,22 @@
           tag: 'Mobile App Production',
           artType: 'play-console',
           desc: 'Apps we build and publish from our Google Play Console organization account: SABR APP and Credit Book live in production, with a new SABR 2.0 built from scratch; Guilty Grid, our new detective puzzle game with 100 levels; and Word World Connect in closed testing.'
+        },
+        {
+          id: 'brand3',
+          k: 'design', t: 'img',
+          candidates: ['media/wicket-brand-identity.jpg'],
+          n: 'Wicket: Full Brand Identity',
+          tag: 'Logo · Packaging · Brand Guide',
+          desc: 'Logo, colours, fonts, three can designs, three flyers and an 8-page brand guide for Wicket, a British sparkling drink brand created in our studio.'
+        },
+        {
+          id: 'brand4',
+          k: 'design', t: 'img',
+          candidates: ['media/wicket-bus-stop-poster.jpg'],
+          n: 'Wicket: Bus Stop Poster',
+          tag: 'Outdoor Advertising · Drinks',
+          desc: 'Bus stop poster for the rhubarb flavour of Wicket, a British sparkling drink brand created in our studio. Photo: 4300streetcar, CC BY 4.0, edited.'
         },
         {
           id: 'brand1',
@@ -2292,7 +2316,7 @@
         }
 
         gridEl.innerHTML = PORTFOLIO_ITEMS.map((item, idx) => {
-          const primaryImg = resolveCandidateUrl(item.candidates);
+          const primaryImg = resolveCandidateUrl(item.thumb ? [item.thumb] : item.candidates);
           if (item.t === 'video') {
             return `
               <button type="button" class="work-card tilt-card text-left group reveal in" data-idx="${idx}" data-cat="${item.k}" data-tilt data-cursor="WATCH" aria-label="Play ${escapeHtml(item.n)}">

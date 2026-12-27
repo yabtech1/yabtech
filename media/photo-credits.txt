@@ -1,0 +1,13 @@
+Photo credits
+
+media/wicket-billboard.jpg and media/wicket-billboard-card.jpg
+Background photo: "Blank billboards in Newfoundland Circus, Bristol - March 2026" by Captain Galaxy
+https://commons.wikimedia.org/w/index.php?curid=192694555
+Licence: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Changes: our artwork added to the billboard, colours changed to evening, a sign removed, cropped.
+
+media/wicket-bus-stop-poster.jpg
+Background photo: "Elm Street at Porter Square Shopping Center bus stop September 2026" by 4300streetcar
+https://commons.wikimedia.org/w/index.php?curid=200420439
+Licence: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Changes: our artwork added to the poster panel, a sticker removed, cropped.
