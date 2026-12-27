@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Cup Duel: your turn!</title>
+<meta name="description" content="Throw the ball into the cups, then send the turn to a friend. No install needed.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://yabtech.site/cupduel/">
+<meta property="og:title" content="Cup Duel: your turn!"><meta property="og:description" content="Hit all 6 cups before your friend does. Plays right here, no install.">
+<meta property="og:image" content="https://yabtech.site/cupduel/preview.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image"><link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png">
+<meta name="theme-color" content="#2B1B5A"><meta name="robots" content="noindex">
+<style>
+@font-face{font-family:Fredoka;font-weight:500;src:url(fonts/Fredoka_500Medium.ttf);font-display:swap}
+@font-face{font-family:Fredoka;font-weight:700;src:url(fonts/Fredoka_700Bold.ttf);font-display:swap}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%;overflow:hidden;overscroll-behavior:none;background:#2B1B5A;color:#fff;font:500 17px/1.35 Fredoka,system-ui,sans-serif;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+canvas{position:fixed;inset:0;width:100%;height:100%;touch-action:none}
+[hidden]{display:none!important}
+button,input{font:inherit;color:inherit}
+button{border:0;cursor:pointer;border-radius:18px;padding:15px 20px;font-weight:700;font-size:19px;min-height:52px;background:rgba(255,255,255,.16);width:100%}
+button:active{transform:translateY(2px)}
+button:focus-visible,input:focus-visible{outline:3px solid #FFD84D;outline-offset:3px}
+.go{background:#FFD84D;color:#2B1B5A;box-shadow:0 5px 0 #D9A900}.wa{background:#0E7A43;box-shadow:0 5px 0 #085229}
+#hud{position:fixed;left:0;right:0;top:0;padding:calc(env(safe-area-inset-top) + 10px) 12px 0;display:flex;gap:8px;align-items:center;pointer-events:none}
+#hud button{pointer-events:auto;width:46px;min-height:46px;padding:0;font-size:22px;flex:none;background:rgba(20,10,55,.55)}
+.who{flex:1;min-width:0;background:rgba(20,10,55,.55);border-radius:14px;padding:6px 10px;border:2px solid transparent}
+.who.on{border-color:#FFD84D}.who b{display:block;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.who span{font-size:13px}
+#tip{position:fixed;left:16px;right:16px;bottom:calc(env(safe-area-inset-bottom) + 14px);text-align:center;font-weight:700;font-size:18px;text-shadow:0 2px 6px #1a0f3d;pointer-events:none}
+#shout{position:fixed;left:0;right:0;top:27%;text-align:center;font-weight:700;font-size:46px;text-shadow:0 4px 0 #1a0f3d;pointer-events:none;opacity:0}
+#shout.pop{animation:pop 1s ease-out}@keyframes pop{0%{opacity:0;transform:scale(.5)}20%{opacity:1;transform:scale(1.12)}75%{opacity:1;transform:scale(1)}100%{opacity:0;transform:translateY(-20px)}}
+@media(prefers-reduced-motion:reduce){#shout.pop{animation-name:fade}@keyframes fade{0%,80%{opacity:1}100%{opacity:0}}}
+#sheet{position:fixed;inset:0;display:flex;align-items:flex-end;justify-content:center;background:linear-gradient(rgba(20,10,55,.35),rgba(20,10,55,.93) 48%);padding:20px 18px calc(env(safe-area-inset-bottom) + 22px);overflow:auto}
+#card{width:100%;max-width:430px;display:grid;gap:12px;margin-top:auto}
+#card h1{font-size:38px;line-height:1.05;text-align:center}#card p{text-align:center;font-size:18px}#card small{text-align:center;font-size:14px;opacity:.9}
+#card label{display:grid;gap:5px;font-size:15px}#card input{background:#fff;color:#2B1B5A;border:0;border-radius:14px;padding:13px 15px;font-size:18px;width:100%;user-select:text;-webkit-user-select:text}
+#games{display:grid;gap:8px;max-height:26vh;overflow:auto}#games button{font-size:16px;min-height:48px;padding:10px 14px;text-align:left}
+</style></head><body>
+<canvas id="c" role="img" aria-label="A table with cups at the far end. Flick the ball up to throw it."></canvas>
+<div id="hud" hidden><button id="home" aria-label="Home">⌂</button><div class="who" id="w0"><b></b><span></span></div><div class="who" id="w1"><b></b><span></span></div><button id="mute" aria-label="Sound"></button></div>
+<div id="shout" aria-live="polite"></div><div id="tip"></div>
+<div id="sheet"><div id="card"></div></div>
+<script type="module" src="game.js"></script></body></html>
