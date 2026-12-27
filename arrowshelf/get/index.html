@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Arrow Shelf</title>
+<script>
+  // Turn this to true on the day Arrow Shelf is live on Google Play. The games themselves need no update.
+  var onPlay = false;
+  var from = (/[?&]from=([a-z]+)/.exec(location.search) || [])[1] || 'site';
+  location.replace(onPlay && /android/i.test(navigator.userAgent)
+    ? 'https://play.google.com/store/apps/details?id=site.yabtech.arrowshelf&referrer=' + encodeURIComponent('utm_source=' + from + '&utm_medium=game')
+    : '../app/');
+</script>
+</head>
+<body style="font-family:sans-serif;text-align:center;padding:40px 20px">
+<p><a href="../app/">Play Arrow Shelf</a></p>
+</body>
+</html>
