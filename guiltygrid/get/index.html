@@ -5,16 +5,38 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Guilty Grid</title>
+<meta property="og:title" content="Guilty Grid: can you beat me?">
+<meta property="og:description" content="A free puzzle game. Tap to play.">
+<meta property="og:image" content="https://yabtech.site/guiltygrid/app/icons/icon-512.png">
+<style>
+  body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px; padding: 24px; box-sizing: border-box; background: #2B2D6E; color: #fff; font: 18px/1.4 system-ui, sans-serif; text-align: center; }
+  img { width: 112px; height: 112px; border-radius: 26px; }
+  h1 { margin: 0; font-size: 30px; }
+  p { margin: 0; }
+  a { color: #fff; }
+  .go { background: #FFC93C; color: #1B1E4B; font-weight: 700; font-size: 20px; text-decoration: none; padding: 15px 34px; border-radius: 18px; }
+</style>
+</head>
+<body>
+<img src="../app/icons/icon-512.png" alt="">
+<h1>Can you beat me?</h1>
+<p>Play Guilty Grid for free.</p>
+<a class="go" id="go" href="../app/">Play now</a>
+<a id="web" href="../app/">Play in the browser instead</a>
 <script>
   // Turn this to true on the day Guilty Grid is live on Google Play. The games themselves need no update.
   var onPlay = false;
-  var from = (/[?&]from=([a-z]+)/.exec(location.search) || [])[1] || 'site';
-  location.replace(onPlay && /android/i.test(navigator.userAgent)
-    ? 'https://play.google.com/store/apps/details?id=site.yabtech.guiltygrid&referrer=' + encodeURIComponent('utm_source=' + from + '&utm_medium=game')
-    : '../app/');
+  var from = (/[?&]from=([a-z]+)/.exec(location.search) || [])[1] || 'friend';
+  var dare = (/[?&]c=(d?\d{1,5}-[123]-\d{1,5})(?:&|$)/.exec(location.search) || [])[1];
+  var web = '../app/' + (dare ? '?c=' + dare : '');
+  var store = 'https://play.google.com/store/apps/details?id=site.yabtech.guiltygrid&referrer=' + encodeURIComponent('utm_source=' + from + '&utm_medium=game');
+  if (!onPlay || !/android/i.test(navigator.userAgent)) location.replace(web);
+  else if (!dare) location.replace(store);
+  else {
+    // Opens the same puzzle in the app if the phone has it, or Google Play if not. Browsers allow this only on a tap.
+    document.getElementById('go').href = 'intent:///?c=' + dare + '#Intent;scheme=guiltygrid;package=site.yabtech.guiltygrid;S.browser_fallback_url=' + encodeURIComponent(store) + ';end';
+    document.getElementById('web').href = web;
+  }
 </script>
-</head>
-<body style="font-family:sans-serif;text-align:center;padding:40px 20px">
-<p><a href="../app/">Play Guilty Grid</a></p>
 </body>
 </html>
