@@ -7,8 +7,8 @@
   "scope": "/sabr/app/",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#12352C",
-  "theme_color": "#12352C",
+  "background_color": "#CFE0E6",
+  "theme_color": "#234574",
   "icons": [
     {
       "src": "icons/icon-192.png",
