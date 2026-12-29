@@ -29,6 +29,102 @@
   "publisher": { "@type": "Organization", "name": "Yabtech Hub", "url": "https://yabtech.site" }
 }
 </script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "What is Credit Book?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Credit Book is a free debt book app for shops and small businesses that sell on credit. It replaces the paper notebook: you record what each customer takes and pays, and the app shows what they still owe."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How do I record customer debts on my phone?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Install Credit Book, add the customer, then tap \"You gave\" when they take goods on credit and \"You got\" when they pay. The app adds up the balance for you and keeps the date of every entry."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Is Credit Book free?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. You can record debts and payments for up to 50 customers and send 2 reminders a day for free. Pro removes ads and the limits with a one-time payment."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How do I politely ask a customer to pay?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Open the customer and tap WhatsApp or SMS. Credit Book writes a short, friendly reminder with their name and the exact balance. You can read it and change it before you send it."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What if a customer says they already paid?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Open their page and check together. Every sale and payment is listed with its date and the balance after it. You can also send them the full list as a PDF statement."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Does it work without internet?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. Everything is saved on your phone, so you can record sales anywhere. You only need data to send a WhatsApp reminder."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What happens if I lose or change my phone?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Go to Settings and tap \"Save a backup\", then keep the file somewhere outside the phone, such as Google Drive. On the new phone, install Credit Book and tap \"Restore a backup\". Saving is free with a short ad, or any time with Pro. Restoring is always free. Backups are not automatic, so save one often. If you have Pro, tap \"Restore purchase\" to get it back."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Who can see my customers and amounts?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Only you. Your records are stored on your phone and we never receive them. If you save a backup or send a statement, it goes only where you choose. Read the privacy policy."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Does Credit Book lend money or collect payments?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. Credit Book only keeps records. Customers pay you directly, the way they do now, and you record it in the app."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Which currencies does it support?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Any. It picks your local currency automatically (₦, KSh, GH₵, $ and more), and you can change it in Settings."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Is there an iPhone version?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "The App Store version is coming. Until then, iPhone users can use the free Credit Book web app: open it in Safari, tap Share, then \"Add to Home Screen\". It works offline and keeps your records on your phone."
+   }
+  }
+ ]
+}
+</script>
 <style>
   :root { --blue: #1F4E8C; --blue-dark: #163866; --red: #C62828; --green: #1B7F3B; --text: #1b1f24; --muted: #5b6573; --bg: #F4F6F9; }
   * { box-sizing: border-box; }
@@ -46,7 +142,7 @@
   .play:hover { background: #E8EEF7; }
   .webapp { display: block; margin-top: 14px; color: inherit; font-weight: 600; }
   .small { font-size: 14px; color: #C3D3EA; margin-top: 12px; }
-  .phone { width: 100%; max-width: 300px; justify-self: center; border-radius: 28px; box-shadow: 0 24px 50px rgba(0,0,0,.35); }
+  .phone { width: 100%; height: auto; max-width: 300px; justify-self: center; border-radius: 28px; box-shadow: 0 24px 50px rgba(0,0,0,.35); }
   section { padding: 64px 0; }
   section.alt { background: var(--bg); }
   h2 { font-size: 30px; margin: 0 0 12px; text-align: center; }
@@ -57,7 +153,7 @@
   .card p { margin: 0; color: var(--muted); }
   .shots { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
   .shots figure { margin: 0; text-align: center; }
-  .shots img { width: 100%; border-radius: 18px; box-shadow: 0 10px 24px rgba(16,40,80,.15); }
+  .shots img { width: 100%; height: auto; border-radius: 18px; box-shadow: 0 10px 24px rgba(16,40,80,.15); }
   .shots figcaption { margin-top: 10px; font-weight: 600; font-size: 15px; }
   .steps { counter-reset: s; list-style: none; padding: 0; max-width: 640px; margin: 0 auto; }
   .steps li { counter-increment: s; position: relative; padding: 0 0 20px 52px; }
@@ -149,6 +245,8 @@
       <tr><td>Customers</td><td class="c">Up to 50</td><td class="c">Unlimited</td></tr>
       <tr><td>WhatsApp &amp; SMS reminders</td><td class="c">2 a day</td><td class="c">Unlimited</td></tr>
       <tr><td>PDF statements</td><td class="c">Watch a short ad</td><td class="c">✓</td></tr>
+      <tr><td>Save a backup</td><td class="c">Watch a short ad</td><td class="c">✓</td></tr>
+      <tr><td>Restore a backup</td><td class="c">✓</td><td class="c">✓</td></tr>
       <tr><td>Ads</td><td class="c">Yes</td><td class="c">None</td></tr>
     </table>
   </div>
@@ -156,11 +254,16 @@
 
 <section>
   <div class="wrap faq">
-    <h2>Questions</h2>
+    <h2>Questions shop owners ask</h2>
+    <details><summary>What is Credit Book?</summary><p>Credit Book is a free debt book app for shops and small businesses that sell on credit. It replaces the paper notebook: you record what each customer takes and pays, and the app shows what they still owe.</p></details>
+    <details><summary>How do I record customer debts on my phone?</summary><p>Install Credit Book, add the customer, then tap "You gave" when they take goods on credit and "You got" when they pay. The app adds up the balance for you and keeps the date of every entry.</p></details>
     <details><summary>Is Credit Book free?</summary><p>Yes. You can record debts and payments for up to 50 customers and send 2 reminders a day for free. Pro removes ads and the limits with a one-time payment.</p></details>
+    <details><summary>How do I politely ask a customer to pay?</summary><p>Open the customer and tap WhatsApp or SMS. Credit Book writes a short, friendly reminder with their name and the exact balance. You can read it and change it before you send it.</p></details>
+    <details><summary>What if a customer says they already paid?</summary><p>Open their page and check together. Every sale and payment is listed with its date and the balance after it. You can also send them the full list as a PDF statement.</p></details>
     <details><summary>Does it work without internet?</summary><p>Yes. Everything is saved on your phone, so you can record sales anywhere. You only need data to send a WhatsApp reminder.</p></details>
-    <details><summary>Who can see my customers and amounts?</summary><p>Only you. Your records are stored on your phone and never uploaded. Read the <a href="/creditbook/privacy/">privacy policy</a>.</p></details>
-    <details><summary>What happens if I change phones?</summary><p>Pro moves with your Google account: tap "Restore purchase" on the new phone. Your ledger itself is stored on the phone you used.</p></details>
+    <details><summary>What happens if I lose or change my phone?</summary><p>Go to Settings and tap "Save a backup", then keep the file somewhere outside the phone, such as Google Drive. On the new phone, install Credit Book and tap "Restore a backup". Saving is free with a short ad, or any time with Pro. Restoring is always free. Backups are not automatic, so save one often. If you have Pro, tap "Restore purchase" to get it back.</p></details>
+    <details><summary>Who can see my customers and amounts?</summary><p>Only you. Your records are stored on your phone and we never receive them. If you save a backup or send a statement, it goes only where you choose. Read the <a href="/creditbook/privacy/">privacy policy</a>.</p></details>
+    <details><summary>Does Credit Book lend money or collect payments?</summary><p>No. Credit Book only keeps records. Customers pay you directly, the way they do now, and you record it in the app.</p></details>
     <details><summary>Which currencies does it support?</summary><p>Any. It picks your local currency automatically (₦, KSh, GH₵, $ and more), and you can change it in Settings.</p></details>
     <details><summary>Is there an iPhone version?</summary><p>The App Store version is coming. Until then, iPhone users can use the free <a href="/creditbook/app/">Credit Book web app</a>: open it in Safari, tap Share, then "Add to Home Screen". It works offline and keeps your records on your phone.</p></details>
   </div>
