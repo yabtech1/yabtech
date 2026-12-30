@@ -13,7 +13,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Yabdev Studio">
   <meta property="og:title" content="Yabdev Studio — AI Video Production, UGC Ads & App Development">
-  <meta property="og:description" content="AI video, UGC ads, graphic design, web design, app development, and The AI Creator Protocol. Step-by-step AI video tutorials at yabtech.site/tutorials.">
+  <meta property="og:description" content="AI video, UGC ads, graphic design, web design, app development, and AI video guides. Step-by-step AI video tutorials at yabtech.site/tutorials.">
   <meta property="og:url" content="https://yabtech.site/">
   <meta property="og:image" content="https://yabtech.site/media/yabdev-link-picture.jpg">
   <meta property="og:image:width" content="1200">
@@ -24,7 +24,7 @@
   <link rel="apple-touch-icon" href="/media/icon-180.png">
   <meta name="twitter:card" content="summary_large_image">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","@id":"https://yabtech.site/#studio","name":"Yabdev Studio","url":"https://yabtech.site/","logo":"https://yabtech.site/media/icon-512.png","image":"https://yabtech.site/media/yabdev-link-picture.jpg","description":"Yabdev Studio makes story-driven AI videos, UGC product ads, 2D/3D animation, websites and mobile apps for brands and creators worldwide. Free AI video tutorials included.","telephone":"+2348147017603","areaServed":"Worldwide","sameAs":["https://www.youtube.com/@yabdevstudio","https://www.instagram.com/yabdevstudio","https://www.tiktok.com/@yabdevstudio","https://www.linkedin.com/in/yabtech"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"Studio services","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI Video & Animation"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Storytelling UGC Ads"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"YouTube Automation"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Graphic & Book Cover Design"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Interactive Web Design"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Mobile App Development"}}]}}</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What can Yabdev Studio make for me?","acceptedAnswer":{"@type":"Answer","text":"We produce story-driven AI videos, 2D/3D animated shorts, vertical UGC product ads, brand graphics, interactive websites, and production mobile apps on Google Play Console."}},{"@type":"Question","name":"How do I start a project with the studio?","acceptedAnswer":{"@type":"Answer","text":"Click any WhatsApp button on this site or message +234 814 7017 603 with what you want to build, who it is for, and your target deadline."}},{"@type":"Question","name":"What is inside The AI Creator Protocol?","acceptedAnswer":{"@type":"Answer","text":"The Viralex 45-Minute Editing System, The 7-Day High-Retention Content Sprint, and 50 Engineered Copy-Paste AI Prompts, available on Gumroad or the Whop Hub."}},{"@type":"Question","name":"Do you work with clients worldwide?","acceptedAnswer":{"@type":"Answer","text":"Yes. We work online with clients and creators worldwide, by WhatsApp and email."}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What can Yabdev Studio make for me?","acceptedAnswer":{"@type":"Answer","text":"We produce story-driven AI videos, 2D/3D animated shorts, vertical UGC product ads, brand graphics, interactive websites, and production mobile apps on Google Play Console."}},{"@type":"Question","name":"How do I start a project with the studio?","acceptedAnswer":{"@type":"Answer","text":"Click any WhatsApp button on this site or message +234 814 7017 603 with what you want to build, who it is for, and your target deadline."}},{"@type":"Question","name":"What is in The AI Video Creator Pack?","acceptedAnswer":{"@type":"Answer","text":"Two written guides. Creator Protocol: AI UGC That Looks Real is a 55-page guide to product videos with AI people, with 45 prompts. Tell the Story. Hide the Face. is a 40-page guide to faceless Islamic story videos, with 12 prompts. Each costs $19, or $29 for both. Available on Gumroad and Whop."}},{"@type":"Question","name":"Do you work with clients worldwide?","acceptedAnswer":{"@type":"Answer","text":"Yes. We work online with clients and creators worldwide, by WhatsApp and email."}}]}</script>
   
   <!-- Google Fonts: Syne, Plus Jakarta Sans, JetBrains Mono, Anton (for the warped YABDEV stencil logo) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -368,74 +368,6 @@
       to { transform: translateX(-50%); }
     }
 
-    /* Interactive 3D Book Showcase (Matches Uploaded Hardcover Stack) */
-    .book-scene {
-      perspective: 1400px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 24px;
-    }
-    .book-3d {
-      width: 300px;
-      height: 410px;
-      position: relative;
-      transform-style: preserve-3d;
-      transform: rotateY(-22deg) rotateX(8deg);
-      transition: transform 0.2s ease-out;
-      cursor: grab;
-    }
-    .book-front {
-      position: absolute;
-      inset: 0;
-      border-radius: 6px 16px 16px 6px;
-      background: linear-gradient(155deg, #0c1218 0%, #05080b 100%);
-      border: 1.5px solid rgba(16, 185, 129, 0.45);
-      transform: translateZ(26px);
-      overflow: hidden;
-      box-shadow: 0 30px 70px -15px rgba(11, 13, 23, 0.45), 0 0 35px rgba(16, 185, 129, 0.25);
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-    }
-    .book-spine {
-      position: absolute;
-      top: 0;
-      left: 0;
-      width: 52px;
-      height: 100%;
-      background: linear-gradient(180deg, #07120e 0%, #030706 100%);
-      transform: rotateY(-90deg) translateZ(26px);
-      border-radius: 4px 0 0 4px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      writing-mode: vertical-rl;
-      font-family: var(--font-mono);
-      font-size: 11px;
-      letter-spacing: 0.2em;
-      font-weight: 700;
-      color: #34d399;
-      border: 1px solid rgba(52, 211, 153, 0.35);
-    }
-    .book-pages {
-      position: absolute;
-      top: 6px;
-      right: 0;
-      width: 48px;
-      height: calc(100% - 12px);
-      background: repeating-linear-gradient(90deg, #f8fafc 0px, #f8fafc 2px, #cbd5e1 2px, #cbd5e1 4px);
-      transform: rotateY(90deg) translateZ(274px);
-    }
-    .book-back {
-      position: absolute;
-      inset: 0;
-      background: #070a0e;
-      border-radius: 16px 6px 6px 16px;
-      transform: translateZ(-26px) rotateY(180deg);
-      border: 1px solid rgba(255,255,255,0.15);
-    }
-
     /* Portfolio Item Cards */
     .work-card {
       aspect-ratio: 4 / 5;
@@ -627,9 +559,9 @@
           <a href="#services" class="hover:text-[var(--ink)] transition-colors">Services</a>
           <a href="#work" class="hover:text-[var(--ink)] transition-colors flex items-center gap-1.5">
             <span class="w-2 h-2 rounded-full" style="background: var(--accent)"></span>
-            Portfolio (31)
+            Portfolio (32)
           </a>
-          <a href="#protocol" class="hover:text-[var(--ink)] transition-colors">AI Protocol Book</a>
+          <a href="#protocol" class="hover:text-[var(--ink)] transition-colors">AI Video Guides</a>
           <a href="/tutorials/" class="hover:text-[var(--ink)] transition-colors">Tutorials</a>
           <details class="more-menu">
             <summary>More <i class="ph-bold ph-caret-down" aria-hidden="true"></i></summary>
@@ -663,8 +595,8 @@
             </button>
           </div>
 
-          <a href="https://whop.com/yabtech-studio?a=grandreaderd8" target="_blank" rel="noopener" class="hidden md:inline-flex btn-ghost !py-2 !px-4 !text-xs font-mono-tech uppercase tracking-wider" data-cursor="WHOP">
-            <i class="ph-fill ph-sparkle text-sm" style="color: var(--accent)"></i> Whop Hub
+          <a href="https://yabdev.gumroad.com" target="_blank" rel="noopener" class="hidden md:inline-flex btn-ghost !py-2 !px-4 !text-xs font-mono-tech uppercase tracking-wider" data-cursor="SHOP">
+            <i class="ph-fill ph-sparkle text-sm" style="color: var(--accent)"></i> Shop
           </a>
 
           <a href="https://wa.me/2348147017603?text=Hi%20Yabdev%20Studio%21%20I%27d%20like%20to%20start%20a%20project." target="_blank" rel="noopener" class="hidden sm:inline-flex btn-primary !py-2.5 !px-5 !text-sm" data-cursor="WHATSAPP">
@@ -690,8 +622,8 @@
         </div>
         <div class="grid grid-cols-2 gap-2.5 text-sm font-display font-bold">
           <a href="#services" class="p-3 rounded-xl chip-surface">01. Services</a>
-          <a href="#work" class="p-3 rounded-xl chip-surface" style="color: var(--accent)">02. Portfolio (31)</a>
-          <a href="#protocol" class="p-3 rounded-xl chip-surface">03. AI Protocol</a>
+          <a href="#work" class="p-3 rounded-xl chip-surface" style="color: var(--accent)">02. Portfolio (32)</a>
+          <a href="#protocol" class="p-3 rounded-xl chip-surface">03. AI Guides</a>
           <a href="#process" class="p-3 rounded-xl chip-surface">04. Process</a>
           <a href="#ecosystem" class="p-3 rounded-xl chip-surface">05. Social Hub</a>
           <a href="#contact" class="p-3 rounded-xl chip-surface">06. Contact</a>
@@ -707,8 +639,8 @@
           </div>
         </details>
         <div class="flex flex-wrap gap-2 pt-2">
-          <a href="https://yabdev.gumroad.com/l/THEAICREATORPROTOCOL" target="_blank" rel="noopener" class="btn-primary flex-1 !text-xs">Get AI Protocol Book</a>
-          <a href="https://whop.com/yabtech-studio?a=grandreaderd8" target="_blank" rel="noopener" class="btn-ghost flex-1 !text-xs">Join Whop Studio</a>
+          <a href="https://yabdev.gumroad.com" target="_blank" rel="noopener" class="btn-primary flex-1 !text-xs">Get the AI Video Guides</a>
+          <a href="https://whop.com/yabdev-studio" target="_blank" rel="noopener" class="btn-ghost flex-1 !text-xs">Shop on Whop</a>
         </div>
       </div>
     </header>
@@ -730,7 +662,7 @@
         </h1>
 
         <p class="text-base sm:text-lg text-[var(--muted)] max-w-2xl leading-relaxed font-medium">
-          People don’t connect with products—they connect with stories. <strong class="text-[var(--ink)]">Yabdev Studio</strong> blends cinematic AI animation, high-retention <a href="/ai-ugc-ads/" class="underline font-bold text-[var(--ink)]">UGC ads</a>, brand design, and Google Play production apps with our <strong class="text-[var(--ink)]">AI Creator Protocol</strong> operating system.
+          People don’t connect with products—they connect with stories. <strong class="text-[var(--ink)]">Yabdev Studio</strong> blends cinematic AI animation, high-retention <a href="/ai-ugc-ads/" class="underline font-bold text-[var(--ink)]">UGC ads</a>, brand design, and Google Play production apps. We also teach how we make AI videos in two <a href="#protocol" class="underline font-bold text-[var(--ink)]">step-by-step guides</a>.
         </p>
 
         <!-- Primary Action Row -->
@@ -739,13 +671,13 @@
             <i class="ph-fill ph-play-circle text-lg"></i>
             <span>Watch Studio Portfolio</span>
           </a>
-          <a href="https://yabdev.gumroad.com/l/THEAICREATORPROTOCOL" target="_blank" rel="noopener" class="btn-ghost" data-cursor="GUMROAD">
+          <a href="https://yabdev.gumroad.com" target="_blank" rel="noopener" class="btn-ghost" data-cursor="GUMROAD">
             <i class="ph-duotone ph-book-open-text text-lg" style="color: var(--accent)"></i>
-            <span>The AI Creator Protocol</span>
+            <span>AI Video Guides</span>
           </a>
-          <a href="https://whop.com/yabtech-studio?a=grandreaderd8" target="_blank" rel="noopener" class="btn-ghost" data-cursor="WHOP">
+          <a href="https://whop.com/yabdev-studio" target="_blank" rel="noopener" class="btn-ghost" data-cursor="WHOP">
             <i class="ph-duotone ph-crown-simple text-lg" style="color: var(--accent-2)"></i>
-            <span>Yabtech Whop Hub</span>
+            <span>Shop on Whop</span>
           </a>
         </div>
 
@@ -829,12 +761,12 @@
           <!-- Studio Proof Metrics Bar -->
           <div class="tilt-inner grid grid-cols-3 gap-2.5 pt-3.5 text-center">
             <div class="p-2.5 rounded-xl chip-surface">
-              <p class="font-display font-extrabold text-lg sm:text-xl text-[var(--ink)]">45 Min</p>
-              <p class="font-mono-tech text-[10px] uppercase text-[var(--muted)]">Viralex System</p>
+              <p class="font-display font-extrabold text-lg sm:text-xl text-[var(--ink)]">2 Guides</p>
+              <p class="font-mono-tech text-[10px] uppercase text-[var(--muted)]">AI Video</p>
             </div>
             <div class="p-2.5 rounded-xl chip-surface">
-              <p class="font-display font-extrabold text-lg sm:text-xl" style="color: var(--accent)">50 Prompts</p>
-              <p class="font-mono-tech text-[10px] uppercase text-[var(--muted)]">AI Creator Protocol</p>
+              <p class="font-display font-extrabold text-lg sm:text-xl" style="color: var(--accent)">57 Prompts</p>
+              <p class="font-mono-tech text-[10px] uppercase text-[var(--muted)]">Creator Pack</p>
             </div>
             <div class="p-2.5 rounded-xl chip-surface">
               <p class="font-display font-extrabold text-lg sm:text-xl" style="color: var(--accent-2)">Live Apps</p>
@@ -856,7 +788,7 @@
         <span style="color: var(--accent)">✦</span>
         <span>HIGH-RETENTION UGC ADS</span>
         <span style="color: var(--accent-2)">✦</span>
-        <span>THE AI CREATOR PROTOCOL</span>
+        <span>THE AI VIDEO CREATOR PACK</span>
         <span style="color: var(--accent)">✦</span>
         <span>SABR APP &amp; GOOGLE PLAY DEPLOYMENT</span>
         <span style="color: var(--accent-2)">✦</span>
@@ -869,7 +801,7 @@
         <span style="color: var(--accent)">✦</span>
         <span>HIGH-RETENTION UGC ADS</span>
         <span style="color: var(--accent-2)">✦</span>
-        <span>THE AI CREATOR PROTOCOL</span>
+        <span>THE AI VIDEO CREATOR PACK</span>
         <span style="color: var(--accent)">✦</span>
         <span>SABR APP &amp; GOOGLE PLAY DEPLOYMENT</span>
         <span style="color: var(--accent-2)">✦</span>
@@ -892,8 +824,8 @@
 
         <!-- Filter Buttons -->
         <div class="flex flex-wrap gap-2" role="group" aria-label="Filter Portfolio">
-          <button type="button" class="filter-btn px-4 py-2 rounded-full text-xs font-mono-tech font-bold uppercase tracking-wider border transition cursor-pointer" data-filter="all" aria-pressed="true" style="background: var(--accent); color: #fff; border-color: var(--accent)">All Work (31)</button>
-          <button type="button" class="filter-btn px-4 py-2 rounded-full text-xs font-mono-tech font-bold uppercase tracking-wider chip-surface cursor-pointer" data-filter="video" aria-pressed="false">Videos &amp; Ads (23)</button>
+          <button type="button" class="filter-btn px-4 py-2 rounded-full text-xs font-mono-tech font-bold uppercase tracking-wider border transition cursor-pointer" data-filter="all" aria-pressed="true" style="background: var(--accent); color: #fff; border-color: var(--accent)">All Work (32)</button>
+          <button type="button" class="filter-btn px-4 py-2 rounded-full text-xs font-mono-tech font-bold uppercase tracking-wider chip-surface cursor-pointer" data-filter="video" aria-pressed="false">Videos &amp; Ads (24)</button>
           <button type="button" class="filter-btn px-4 py-2 rounded-full text-xs font-mono-tech font-bold uppercase tracking-wider chip-surface cursor-pointer" data-filter="design" aria-pressed="false">Book &amp; Brand Identity (6)</button>
           <button type="button" class="filter-btn px-4 py-2 rounded-full text-xs font-mono-tech font-bold uppercase tracking-wider chip-surface cursor-pointer" data-filter="web" aria-pressed="false">Google Play Apps &amp; Web (2)</button>
         </div>
@@ -1049,7 +981,7 @@
             <span class="font-mono-tech text-[11px] font-bold uppercase tracking-widest text-[var(--muted)]">06 / Mobile Production</span>
             <h3 class="font-display font-bold text-2xl text-[var(--ink)]">Mobile App Development</h3>
             <p class="text-[var(--muted)] text-sm leading-relaxed">
-              Full-cycle Android &amp; iOS apps shipped all the way to Google Play Console production—including <strong class="text-[var(--ink)]">SABR APP</strong> and <strong class="text-[var(--ink)]">Word World Connect</strong>.
+              Full-cycle Android &amp; iOS apps shipped all the way to Google Play Console production—including <a href="https://play.google.com/store/apps/details?id=com.app.sabrapp" target="_blank" rel="noopener" class="underline font-bold text-[var(--ink)]">SABR APP</a> and <strong class="text-[var(--ink)]">Word World Connect</strong>.
             </p>
           </div>
           <div class="tilt-inner pt-4 border-t border-[var(--line)] flex items-center justify-between text-xs font-mono-tech font-bold" style="color: var(--accent-2)">
@@ -1061,124 +993,47 @@
     </section>
 
     <!-- ======================================================================
-         3D INTERACTIVE BOOK SHOWCASE: THE AI CREATOR PROTOCOL (EXACT COVER)
+         SHOP: AI VIDEO GUIDES (Gumroad main, Whop second)
          ====================================================================== -->
     <section id="protocol" class="max-w-7xl mx-auto px-4 sm:px-6 py-20">
-      <div class="tilt-card p-6 sm:p-12 lg:p-14 rounded-3xl relative overflow-hidden">
-        
-        <div class="relative z-10 grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
-          
-          <!-- Left: Interactive 3D Hardcover Book (Matches Uploaded Book Cover Image) -->
-          <div class="lg:col-span-5 flex flex-col items-center">
-            <div class="book-scene" id="book-interactive-area" data-cursor="3D BOOK">
-              <div class="book-3d" id="book-3d">
-                <div class="book-spine">THE AI CREATOR PROTOCOL &mdash; YABTECH STUDIOS</div>
-                <div class="book-pages"></div>
-                <div class="book-back"></div>
-                <div class="book-front p-5 text-white relative">
-                  <!-- If user mounts WhatsApp Image 2026-11-16 at 9.41.30 PM.jpeg, shows it; plus exact typography from cover -->
-                  <img src="media/ai-creator-protocol-book.jpg" alt="The AI Creator Protocol Hardcover" class="book-cover-img absolute inset-0 w-full h-full object-cover opacity-25 mix-blend-screen" onerror="this.style.display='none'">
-
-                  <div class="relative z-10 text-center pt-1">
-                    <p class="font-mono-tech text-[9px] tracking-[0.22em] text-white/80 uppercase">THE MODERN CREATOR</p>
-                    <p class="font-mono-tech text-[10px] tracking-[0.25em] text-emerald-400 font-bold uppercase mt-0.5">&mdash; OPERATING SYSTEM &mdash;</p>
-                  </div>
-
-                  <div class="relative z-10 text-center my-auto space-y-1">
-                    <p class="font-display font-extrabold text-sm tracking-widest text-white">THE</p>
-                    <h3 class="font-display font-extrabold text-3xl leading-[0.95] tracking-tight text-white">AI CREATOR</h3>
-                    <h3 class="font-display font-extrabold text-3xl leading-[0.95] tracking-tight text-emerald-400">PROTOCOL</h3>
-                    <p class="text-[11px] text-white/85 pt-2 leading-snug">
-                      From Blank Screen to Viral Execution<br>in <strong class="text-emerald-400">45 Minutes</strong> a Day
-                    </p>
-                  </div>
-
-                  <!-- Wireframe Wave Graphic + Includes Box from Cover -->
-                  <div class="relative z-10 space-y-2 pt-2 border-t border-emerald-500/30 text-[10px]">
-                    <div class="text-center">
-                      <span class="px-2.5 py-0.5 rounded-full border border-emerald-400/50 bg-emerald-500/10 text-emerald-300 font-mono-tech text-[9px] uppercase tracking-widest">INCLUDES:</span>
-                    </div>
-                    <ul class="space-y-1 font-mono-tech text-[9.5px] text-white/90">
-                      <li class="flex items-center gap-1.5"><span class="text-emerald-400">&#9635;</span> The Viralex 45-Minute Editing System</li>
-                      <li class="flex items-center gap-1.5"><span class="text-emerald-400">&#9635;</span> The 7-Day High-Retention Content Sprint</li>
-                      <li class="flex items-center gap-1.5"><span class="text-emerald-400">&#9635;</span> 50 Engineered Copy-Paste AI Prompts</li>
-                    </ul>
-                    <div class="pt-1.5 text-center border-t border-white/10">
-                      <span class="font-mono-tech text-[8px] tracking-[0.25em] text-white/60 block">PRESENTED BY</span>
-                      <span class="font-display font-extrabold text-xs tracking-wider text-emerald-400">YABTECH STUDIOS</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <p class="font-mono-tech text-[11px] text-[var(--muted)] mt-1 flex items-center gap-1.5">
-              <i class="ph-bold ph-hand-grabbing" style="color: var(--accent)"></i> Move cursor over hardcover to inspect in 3D
-            </p>
-          </div>
-
-          <!-- Right: Exact Book Modules (Prompt 14, Prompt 28, Prompt 33, Skeleton Framework) -->
-          <div class="lg:col-span-7 space-y-5">
-            <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full chip-surface text-xs font-mono-tech font-bold uppercase tracking-widest" style="color: var(--accent)">
-              <i class="ph-fill ph-lightning"></i> Featured in Videos 2 &amp; 3 &bull; 26-Page Operating System
-            </div>
-
-            <h2 class="font-display font-extrabold text-3xl sm:text-5xl text-[var(--ink)]">
-              From blank screen to viral execution in 45 minutes a day.
-            </h2>
-
-            <p class="text-[var(--muted)] text-base sm:text-lg leading-relaxed font-medium">
-              Stop staring at a blank Google Doc for 2 hours waiting for inspiration. <strong class="text-[var(--ink)]">The AI Creator Protocol</strong> gives beginners, rising creators, and founders the exact system we use inside Yabdev Studio.
-            </p>
-
-            <!-- Exact Prompts & Frameworks from the Uploaded Videos -->
-            <div class="grid sm:grid-cols-2 gap-3.5 pt-1">
-              <div class="p-4 rounded-2xl chip-surface flex items-start gap-3">
-                <span class="px-2 py-1 rounded bg-[var(--accent)] text-white font-mono-tech text-[10px] font-bold shrink-0">PG 10</span>
-                <div>
-                  <h4 class="font-display font-bold text-sm text-[var(--ink)]">Step 3: The Skeleton Framework</h4>
-                  <p class="text-xs text-[var(--muted)] mt-1">Never copy a creator’s words—extract proven outlier hooks with 10x views-to-followers.</p>
-                </div>
-              </div>
-              <div class="p-4 rounded-2xl chip-surface flex items-start gap-3">
-                <span class="px-2 py-1 rounded bg-[var(--accent-2)] text-white font-mono-tech text-[10px] font-bold shrink-0">PROMPT 14</span>
-                <div>
-                  <h4 class="font-display font-bold text-sm text-[var(--ink)]">Competitor Outlier Breakdown</h4>
-                  <p class="text-xs text-[var(--muted)] mt-1">Page 11: Strips out exact hook psychology and remakes it for your niche in 60 seconds.</p>
-                </div>
-              </div>
-              <div class="p-4 rounded-2xl chip-surface flex items-start gap-3">
-                <span class="px-2 py-1 rounded bg-[var(--accent)] text-white font-mono-tech text-[10px] font-bold shrink-0">PROMPT 28</span>
-                <div>
-                  <h4 class="font-display font-bold text-sm text-[var(--ink)]">Faceless Voiceover Converter</h4>
-                  <p class="text-xs text-[var(--muted)] mt-1">Page 14: Converts any normal script into a high-retention faceless voiceover + 15-Minute Idea Funnel.</p>
-                </div>
-              </div>
-              <div class="p-4 rounded-2xl chip-surface flex items-start gap-3">
-                <span class="px-2 py-1 rounded bg-[var(--accent-2)] text-white font-mono-tech text-[10px] font-bold shrink-0">PROMPT 33</span>
-                <div>
-                  <h4 class="font-display font-bold text-sm text-[var(--ink)]">Line-by-Line B-Roll Director</h4>
-                  <p class="text-xs text-[var(--muted)] mt-1">Page 17: Tells you the exact visual clip to drop onto your CapCut timeline every 4 seconds.</p>
-                </div>
-              </div>
-            </div>
-
-            <!-- Direct Purchase & Community Links -->
-            <div class="flex flex-wrap items-center gap-4 pt-3">
-              <a href="https://yabdev.gumroad.com/l/THEAICREATORPROTOCOL" target="_blank" rel="noopener" class="btn-primary" data-cursor="GUMROAD">
-                <i class="ph-bold ph-shopping-bag-open text-lg"></i>
-                <span>Get Protocol on Gumroad</span>
-                <i class="ph-bold ph-arrow-up-right"></i>
-              </a>
-              <a href="https://whop.com/yabtech-studio?a=grandreaderd8" target="_blank" rel="noopener" class="btn-ghost" data-cursor="WHOP HUB">
-                <i class="ph-bold ph-users-three text-lg" style="color: var(--accent-2)"></i>
-                <span>Join Yabtech Studio on Whop</span>
-                <i class="ph-bold ph-arrow-up-right"></i>
-              </a>
-            </div>
-
-          </div>
-        </div>
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <p class="font-mono-tech text-xs font-bold uppercase tracking-[0.2em] mb-2" style="color: var(--accent)">AI video guides</p>
+        <h2 class="font-display font-extrabold text-3xl sm:text-5xl text-[var(--ink)]">Make videos with AI yourself.</h2>
+        <p class="text-[var(--muted)] text-base sm:text-lg leading-relaxed font-medium mt-4">Two written guides with prompts and templates you can copy. Buy one, or get both together for less.</p>
       </div>
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <article class="tilt-card p-5 sm:p-6 rounded-3xl flex flex-col gap-4" style="border: 2px solid var(--accent)">
+          <img src="media/ai-video-creator-pack.jpg" alt="Covers of both AI video guides" loading="lazy" class="w-full rounded-2xl" style="aspect-ratio:16/9;object-fit:cover;object-position:top">
+          <div class="flex items-start justify-between gap-3">
+            <h3 class="font-display font-bold text-xl text-[var(--ink)]">The AI Video Creator Pack</h3>
+            <p class="font-display font-extrabold text-2xl text-[var(--ink)] shrink-0">$29</p>
+          </div>
+          <p class="text-sm text-[var(--muted)] leading-relaxed">Both guides together. Bought separately, they cost $38.</p>
+          <ul class="space-y-1.5 text-sm text-[var(--ink)]"><li class="flex items-start gap-2"><i class="ph-bold ph-check mt-1 shrink-0" style="color: var(--accent)"></i><span>Tell the Story. Hide the Face.</span></li><li class="flex items-start gap-2"><i class="ph-bold ph-check mt-1 shrink-0" style="color: var(--accent)"></i><span>Creator Protocol: AI UGC That Looks Real</span></li><li class="flex items-start gap-2"><i class="ph-bold ph-check mt-1 shrink-0" style="color: var(--accent)"></i><span>57 prompts and 12 templates in total</span></li></ul>
+          <a href="https://yabdev.gumroad.com/l/ai-video-creator-pack" target="_blank" rel="noopener" class="btn-primary mt-auto justify-center" data-cursor="GUMROAD"><span>Get both for $29</span> <i class="ph-bold ph-arrow-up-right"></i></a>
+        </article>
+        <article class="tilt-card p-5 sm:p-6 rounded-3xl flex flex-col gap-4">
+          <img src="media/guide-creator-protocol.jpg" alt="Creator Protocol: AI UGC That Looks Real, guide cover" loading="lazy" class="w-full rounded-2xl" style="aspect-ratio:16/9;object-fit:cover;object-position:top">
+          <div class="flex items-start justify-between gap-3">
+            <h3 class="font-display font-bold text-xl text-[var(--ink)]">Creator Protocol: AI UGC That Looks Real</h3>
+            <p class="font-display font-extrabold text-2xl text-[var(--ink)] shrink-0">$19</p>
+          </div>
+          <p class="text-sm text-[var(--muted)] leading-relaxed">Make product videos with AI people who look real, and offer them to brands.</p>
+          <ul class="space-y-1.5 text-sm text-[var(--ink)]"><li class="flex items-start gap-2"><i class="ph-bold ph-check mt-1 shrink-0" style="color: var(--accent)"></i><span>55-page guide with 12 chapters</span></li><li class="flex items-start gap-2"><i class="ph-bold ph-check mt-1 shrink-0" style="color: var(--accent)"></i><span>45 prompts and 7 templates</span></li><li class="flex items-start gap-2"><i class="ph-bold ph-check mt-1 shrink-0" style="color: var(--accent)"></i><span>10 messages to send to brands</span></li></ul>
+          <a href="https://yabdev.gumroad.com/l/THEAICREATORPROTOCOL" target="_blank" rel="noopener" class="btn-ghost mt-auto justify-center" data-cursor="GUMROAD"><span>Get this guide</span> <i class="ph-bold ph-arrow-up-right"></i></a>
+        </article>
+        <article class="tilt-card p-5 sm:p-6 rounded-3xl flex flex-col gap-4">
+          <img src="media/guide-tell-the-story.jpg" alt="Tell the Story. Hide the Face. guide cover" loading="lazy" class="w-full rounded-2xl" style="aspect-ratio:16/9;object-fit:cover;object-position:top">
+          <div class="flex items-start justify-between gap-3">
+            <h3 class="font-display font-bold text-xl text-[var(--ink)]">Tell the Story. Hide the Face.</h3>
+            <p class="font-display font-extrabold text-2xl text-[var(--ink)] shrink-0">$19</p>
+          </div>
+          <p class="text-sm text-[var(--muted)] leading-relaxed">Make short Islamic story videos with drawn characters who have no faces.</p>
+          <ul class="space-y-1.5 text-sm text-[var(--ink)]"><li class="flex items-start gap-2"><i class="ph-bold ph-check mt-1 shrink-0" style="color: var(--accent)"></i><span>40-page guide in nine steps</span></li><li class="flex items-start gap-2"><i class="ph-bold ph-check mt-1 shrink-0" style="color: var(--accent)"></i><span>12 prompts and 5 templates</span></li><li class="flex items-start gap-2"><i class="ph-bold ph-check mt-1 shrink-0" style="color: var(--accent)"></i><span>A 12-second starter video you can change</span></li></ul>
+          <a href="https://yabdev.gumroad.com/l/tell-the-story" target="_blank" rel="noopener" class="btn-ghost mt-auto justify-center" data-cursor="GUMROAD"><span>Get this guide</span> <i class="ph-bold ph-arrow-up-right"></i></a>
+        </article>
+      </div>
+      <p class="text-center text-sm text-[var(--muted)] mt-8">These are written guides, not video courses, and we don't promise views or income. Prefer Whop? <a href="https://whop.com/yabdev-studio" target="_blank" rel="noopener" class="underline font-semibold text-[var(--ink)]">Buy them there</a> instead.</p>
     </section>
 
     <!-- ======================================================================
@@ -1327,33 +1182,33 @@
           </div>
         </a>
 
-        <!-- 7. Gumroad Store (The AI Creator Protocol) -->
-        <a href="https://yabdev.gumroad.com/l/THEAICREATORPROTOCOL" target="_blank" rel="noopener" class="tilt-card p-6 flex flex-col justify-between gap-6 group text-decoration-none" data-tilt data-cursor="GUMROAD">
+        <!-- 7. Gumroad Store -->
+        <a href="https://yabdev.gumroad.com" target="_blank" rel="noopener" class="tilt-card p-6 flex flex-col justify-between gap-6 group text-decoration-none" data-tilt data-cursor="GUMROAD">
           <div class="flex items-center justify-between">
             <div class="w-12 h-12 rounded-2xl bg-purple-500/15 border border-purple-500/30 flex items-center justify-center text-purple-600">
               <i class="ph-fill ph-book-bookmark text-2xl"></i>
             </div>
-            <span class="font-mono-tech text-[10px] font-bold uppercase tracking-widest px-2.5 py-1 rounded-full bg-purple-500/15 text-purple-700">Get Book</span>
+            <span class="font-mono-tech text-[10px] font-bold uppercase tracking-widest px-2.5 py-1 rounded-full bg-purple-500/15 text-purple-700">Shop</span>
           </div>
           <div>
             <p class="font-mono-tech text-xs font-bold text-purple-600">Gumroad Store</p>
-            <h3 class="font-display font-bold text-xl mt-1 text-[var(--ink)]">The AI Creator Protocol</h3>
-            <p class="text-xs text-[var(--muted)] mt-1.5">Instant download of our 26-page creator system &amp; 50 engineered prompts.</p>
+            <h3 class="font-display font-bold text-xl mt-1 text-[var(--ink)]">AI Video Guides</h3>
+            <p class="text-xs text-[var(--muted)] mt-1.5">Both guides and the $29 pack, as instant downloads.</p>
           </div>
         </a>
 
-        <!-- 8. Whop Hub (Yabtech Studio) -->
-        <a href="https://whop.com/yabtech-studio?a=grandreaderd8" target="_blank" rel="noopener" class="tilt-card p-6 flex flex-col justify-between gap-6 group text-decoration-none" data-tilt data-cursor="WHOP">
+        <!-- 8. Whop shop -->
+        <a href="https://whop.com/yabdev-studio" target="_blank" rel="noopener" class="tilt-card p-6 flex flex-col justify-between gap-6 group text-decoration-none" data-tilt data-cursor="WHOP">
           <div class="flex items-center justify-between">
             <div class="w-12 h-12 rounded-2xl bg-amber-500/15 border border-amber-500/30 flex items-center justify-center text-amber-600">
               <i class="ph-fill ph-crown-simple text-2xl"></i>
             </div>
-            <span class="font-mono-tech text-[10px] font-bold uppercase tracking-widest px-2.5 py-1 rounded-full bg-amber-500/15 text-amber-700">Join Hub</span>
+            <span class="font-mono-tech text-[10px] font-bold uppercase tracking-widest px-2.5 py-1 rounded-full bg-amber-500/15 text-amber-700">Shop</span>
           </div>
           <div>
-            <p class="font-mono-tech text-xs font-bold text-amber-600">Whop Portal</p>
-            <h3 class="font-display font-bold text-xl mt-1 text-[var(--ink)]">Yabtech Studio Hub</h3>
-            <p class="text-xs text-[var(--muted)] mt-1.5">Join our private creator community, courses &amp; automation hub.</p>
+            <p class="font-mono-tech text-xs font-bold text-amber-600">Whop</p>
+            <h3 class="font-display font-bold text-xl mt-1 text-[var(--ink)]">Yabdev Studio on Whop</h3>
+            <p class="text-xs text-[var(--muted)] mt-1.5">The same guides at the same prices, if you prefer to buy on Whop.</p>
           </div>
         </a>
 
@@ -1392,11 +1247,11 @@
 
         <details class="tilt-card p-6 group">
           <summary class="flex items-center justify-between cursor-pointer font-display font-bold text-lg sm:text-xl list-none text-[var(--ink)]">
-            <span>What is inside The AI Creator Protocol?</span>
+            <span>What is in The AI Video Creator Pack?</span>
             <span class="w-8 h-8 rounded-full chip-surface flex items-center justify-center transition-transform group-open:rotate-45 font-bold" style="color: var(--accent)">+</span>
           </summary>
           <p class="text-[var(--muted)] text-sm sm:text-base mt-3 leading-relaxed">
-            It is our complete Modern Creator Operating System by Yabtech Studios: The Viralex 45-Minute Editing System, The 7-Day High-Retention Content Sprint, and 50 Engineered Copy-Paste AI Prompts (including Prompt 14 Competitor Outlier Breakdown &amp; Prompt 33 Line-by-Line B-Roll Director). Grab it on <a href="https://yabdev.gumroad.com/l/THEAICREATORPROTOCOL" target="_blank" rel="noopener" class="underline font-semibold text-[var(--ink)]">Gumroad</a> or join our <a href="https://whop.com/yabtech-studio?a=grandreaderd8" target="_blank" rel="noopener" class="underline font-semibold text-[var(--ink)]">Whop Hub</a>.
+            Two written guides. Creator Protocol: AI UGC That Looks Real is a 55-page guide to product videos with AI people, with 45 prompts. Tell the Story. Hide the Face. is a 40-page guide to faceless Islamic story videos, with 12 prompts. Each costs $19, or $29 for both. Get them on <a href="https://yabdev.gumroad.com/l/ai-video-creator-pack" target="_blank" rel="noopener" class="underline font-semibold text-[var(--ink)]">Gumroad</a> or <a href="https://whop.com/yabdev-studio" target="_blank" rel="noopener" class="underline font-semibold text-[var(--ink)]">Whop</a>.
           </p>
         </details>
 
@@ -1510,8 +1365,8 @@
           <a href="https://www.instagram.com/yabdevstudio?psln=MXQ2Zmoya3hiazc3bQ%3D%3D&utm_source=qr" target="_blank" rel="noopener" class="hover:text-[var(--ink)] transition">Instagram</a>
           <a href="https://www.tiktok.com/@yabdevstudio" target="_blank" rel="noopener" class="hover:text-[var(--ink)] transition">TikTok (@yabdevstudio)</a>
           <a href="https://www.tiktok.com/@yabtech1" target="_blank" rel="noopener" class="hover:text-[var(--ink)] transition">TikTok (@yabtech1)</a>
-          <a href="https://yabdev.gumroad.com/l/THEAICREATORPROTOCOL" target="_blank" rel="noopener" style="color: var(--accent)" class="hover:underline">Gumroad Book</a>
-          <a href="https://whop.com/yabtech-studio?a=grandreaderd8" target="_blank" rel="noopener" style="color: var(--accent-2)" class="hover:underline">Whop Studio</a>
+          <a href="https://yabdev.gumroad.com" target="_blank" rel="noopener" style="color: var(--accent)" class="hover:underline">Gumroad Shop</a>
+          <a href="https://whop.com/yabdev-studio" target="_blank" rel="noopener" style="color: var(--accent-2)" class="hover:underline">Whop Shop</a>
         </div>
 
         <p class="text-xs font-medium">&copy; 2026 Yabdev Studio. All rights reserved. <a href="/privacy/" class="hover:underline">Privacy</a> &middot; <a href="/refund/" class="hover:underline">Refunds</a> &middot; <a href="/terms/" class="hover:underline">Terms</a> &middot; <a href="#" data-cookie-settings class="hover:underline">Cookie settings</a></p>
@@ -1557,6 +1412,19 @@
          1. EXACT UPLOADED PORTFOLIO ITEMS (5 VIDEOS + 3 UPLOADED IMAGES + 2 WEB)
          ---------------------------------------------------------------------- */
       const PORTFOLIO_ITEMS = [
+        {
+          id: 'vid-pagelet',
+          k: 'video', t: 'video',
+          candidates: ['media/pagelet-reading-light-ad.mp4'],
+          p: 'media/pagelet-reading-light-ad.jpg',
+          n: 'Pagelet Reading Light — AI UGC Ad',
+          tag: 'AI UGC Ad · 0:14',
+          aspect: '9/16',
+          synthMode: 0,
+          link: 'https://yabdev.gumroad.com/l/THEAICREATORPROTOCOL',
+          linkText: 'Get the guide',
+          desc: 'The demo ad from our guide, Creator Protocol: AI UGC That Looks Real. The product is made up, and the presenter, her voice and the bedroom are AI-generated. The guide comes with the exact prompts behind it.'
+        },
         {
           id: 'vid20',
           k: 'video', t: 'video',
@@ -2598,20 +2466,6 @@
             card.style.transform = 'perspective(1100px) rotateX(0deg) rotateY(0deg)';
           });
         });
-
-        const bookArea = document.getElementById('book-interactive-area');
-        const book3d = document.getElementById('book-3d');
-        if (bookArea && book3d) {
-          bookArea.addEventListener('pointermove', (e) => {
-            const r = bookArea.getBoundingClientRect();
-            const nx = ((e.clientX - r.left) / r.width - 0.5) * 2;
-            const ny = ((e.clientY - r.top) / r.height - 0.5) * 2;
-            book3d.style.transform = `rotateY(${(-20 + nx * 28).toFixed(1)}deg) rotateX(${(8 - ny * 16).toFixed(1)}deg)`;
-          });
-          bookArea.addEventListener('pointerleave', () => {
-            book3d.style.transform = 'rotateY(-22deg) rotateX(8deg)';
-          });
-        }
       }
 
       /* ----------------------------------------------------------------------
